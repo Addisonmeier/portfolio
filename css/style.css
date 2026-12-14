@@ -1,0 +1,166 @@
+
+/* My colors */
+:root {
+  --color-primary: #1f2a44;
+  --color-accent: #f2a900;
+  --color-background: #f7f7f9;
+  --color-text: #222222;
+  --color-salmon: #fa8072;
+  --color-salmon-light: #fcaca3;
+  --color-salmon-dark: #e9695b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* var to go back to root and my vertical spacing */
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-background);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+main {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1, h2 {
+  line-height: 1.2;
+  margin-bottom: 0.75rem;
+}
+
+
+/* Home, Resume and Samples, salmon page with lighter salmon boxes */
+.page-home,
+.page-resume,
+.page-samples {
+  background-color: var(--color-salmon);
+}
+
+.page-home main,
+.page-resume main {
+  max-width: 50rem;
+}
+
+.page-home .block,
+.page-resume main > h1,
+.page-resume .resume-section,
+.page-samples main > h1,
+.page-samples .sample-card {
+  background-color: var(--color-salmon-light);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 0.6rem ridge var(--color-salmon-dark);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Home */
+.page-home .block p {
+  margin-bottom: 1rem;
+}
+
+.page-home .block p:last-child {
+  margin-bottom: 0;
+}
+
+/* Resume */
+.page-resume .resume-section p {
+  margin-bottom: 1rem;
+}
+
+.page-resume .resume-section p:last-child {
+  margin-bottom: 0;
+}
+
+.page-resume ul {
+  padding-left: 1.25rem;
+}
+
+.page-resume .resume-section a {
+  color: var(--color-primary);
+}
+
+/* Samples*/
+.page-samples .sample-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+/* Header and navigation */
+.site-header {
+  background-color: var(--color-primary);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.main-nav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.main-nav a {
+  text-align: center;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.4rem 1rem;
+  border-bottom: 3px solid transparent;
+}
+
+.main-nav a:hover,
+.main-nav a:focus-visible,
+.main-nav a[aria-current="page"] {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+/* Sample cards */
+.sample-card {
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.sample-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.sample-card .tech-stack {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 1rem;
+}
+
+/* make it responsive */
+@media (max-width: 600px) {
+  .main-nav {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+}
