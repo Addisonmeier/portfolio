@@ -54,11 +54,12 @@ h1, h2 {
 .page-resume main {
   max-width: 50rem;
 }
-
+/* makes all those headings the samr */
 .page-home .block,
 .page-resume main > h1,
 .page-resume .resume-section,
 .page-samples main > h1,
+/* styling my boxs */
 .page-samples .sample-card {
   background-color: var(--color-salmon-light);
   padding: 1.5rem;
