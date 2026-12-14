@@ -123,6 +123,7 @@ h1, h2 {
   border-bottom: 3px solid transparent;
 }
 
+/* hover over a link, when link selected, targets active page link */
 .main-nav a:hover,
 .main-nav a:focus-visible,
 .main-nav a[aria-current="page"] {
